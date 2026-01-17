@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Llantas & Rines PREMIUM | Rendimiento y Estilo</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --rojo: #c40000;
+      --naranja: #ff6a00;
+      --negro: #0e0e0e;
+      --gris: #1b1b1b;
+      --blanco: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--negro);
+      color: var(--blanco);
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--rojo), var(--naranja));
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    header p {
+      font-size: 1.3em;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      background: var(--negro);
+      color: var(--blanco);
+      padding: 15px 30px;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .btn:hover {
+      background: var(--gris);
+      transform: scale(1.05);
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 50px;
+      font-size: 2.2em;
+      color: var(--naranja);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--gris);
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 0 25px rgba(255, 106, 0, 0.25);
+      transition: transform 0.3s;
+    }
+
+    .card:hover { transform: translateY(-8px); }
+
+    .card h3 { color: var(--naranja); }
+
+    .beneficios {
+      background: radial-gradient(circle at top, #1f1f1f, #000);
+    }
+
+    .beneficio {
+      text-align: center;
+      font-size: 1.1em;
+    }
+
+    .beneficio span {
+      font-size: 2.5em;
+      display: block;
+      margin-bottom: 15px;
+    }
+
+    .catalogo img {
+      width: 100%;
+      border-radius: 16px;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, var(--rojo), var(--naranja));
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .cta h2 { color: var(--blanco); }
+
+    iframe { border-radius: 16px; width: 100%; }
+
+    footer {
+      background: #000;
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+
+    .qr {
+      text-align: center;
+    }
+
+    .qr img { margin-top: 20px; }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>VENTA DE LLANTAS EL CHINO</h1>
+  <p>Máximo agarre, diseño agresivo y rendimiento superior para tu vehículo</p>
+  <a href="https://wa.me/50377634319?text=Hola%20👋,%20quiero%20más%20información%20sobre%20llantas%20y%20rines.%20Mi%20vehículo%20es:%20marca,%20modelo%20y%20año%20🚗" class="btn">Cotiza ahora por WhatsApp</a>
+</header>
+
+<section>
+  <h2>¿Por qué elegirnos?</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Amplio stock inmediato</h3>
+      <p>Disponibilidad real para autos, SUV, pickups y alto rendimiento.</p>
+    </div>
+    <div class="card">
+      <h3>Compatibilidad exacta</h3>
+      <p>Seleccionamos llantas y rines exactos para tu modelo y año.</p>
+    </div>
+    <div class="card">
+      <h3>Instalación profesional</h3>
+      <p>Balanceo, alineado y montaje con equipo de última generación.</p>
+    </div>
+  </div>
+</section>
+
+<section class="beneficios">
+  <h2>Beneficios PREMIUM</h2>
+  <div class="grid">
+    <div class="beneficio"><span>🔥</span>Mayor estabilidad</div>
+    <div class="beneficio"><span>⚡</span>Mejor frenado</div>
+    <div class="beneficio"><span>🏁</span>Diseño deportivo</div>
+    <div class="beneficio"><span>🛡️</span>Seguridad garantizada</div>
+  </div>
+</section>
+
+<section class="catalogo">
+  <h2>Catálogo de Productos</h2>
+  <p style="text-align:center; max-width:800px; margin:auto;">Muy pronto podrás ver aquí nuestro <strong>catálogo completo de llantas y rines</strong>, con filtros por marca, modelo, medida y tipo de vehículo. Este espacio está preparado para mostrar precios, disponibilidad y promociones especiales.</p>
+  <div class="grid">
+    <div class="card"><h3>Llantas para Autos</h3><p>Espacio reservado para catálogo.</p></div>
+    <div class="card"><h3>Llantas para SUV & Pickups</h3><p>Espacio reservado para catálogo.</p></div>
+    <div class="card"><h3>Rines Deportivos</h3><p>Espacio reservado para catálogo.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Ubicación</h2>
+  <p>📍 Calle al Volcán, final de Calle Bernal, punto de referencia: bajo el Súper Repuesto, San Salvador, El Salvador</p>
+  <iframe src="https://www.google.com/maps?q=Calle%20al%20Volc%C3%A1n%20San%20Salvador&output=embed" height="320"></iframe>
+</section>
+
+<section>
+  <h2>Horarios de atención</h2>
+  <p style="text-align:center">Lunes a Viernes: 8:00 a.m. – 6:00 p.m.<br>Sábado: 8:00 a.m. – 2:00 p.m.</p>
+</section>
+
+<section class="qr">
+  <h2>Asistente virtual 24/7</h2>
+  <p>Escanea el QR y recibe asesoría inmediata</p>
+  <a href="https://wa.me/50377634319" target="_blank">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/50377634319" alt="QR WhatsApp">
+  </a>
+</section>
+
+<section class="cta">
+  <h2>🚗 Transforma tu vehículo hoy</h2>
+  <p>Potencia tu estilo y seguridad en cada kilómetro</p>
+  <a href="tel:+50377634319" class="btn">Llamar ahora</a>
+</section>
+
+<footer>
+  <p>© 2026 Venta de Llantas El Chino | Diseño web nivel PREMIUM
